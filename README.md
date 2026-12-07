@@ -1,6 +1,6 @@
 # User-Interface-Project
 
-Directory of selected Figma UI/UX designs and prototypes showcasing user flows, responsive layouts, and design systems.
+Figma UI/UX designs and prototypes showcasing user flows, responsive layouts, and design systems.
 
 ## Web, Landing Pages & UI Kits
 * **[Cutlab](https://www.figma.com/design/ZGmehup8QYXQ9mWpTKtLkz/Cutlab?node-id=0-1&t=eyDc1Q1PTCW8EOyd-1)**
